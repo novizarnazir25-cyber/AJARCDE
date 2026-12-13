@@ -940,6 +940,132 @@ button {
 }
 
 /* ==========================================================================
+   6B. Current Issue Showcase (Vol. 11, No. 1 — 2027)
+   ========================================================================== */
+.current-issue-grid {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.current-issue-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-top: 4px solid var(--sd-blue);
+  padding: 22px 20px;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.current-issue-badge {
+  display: inline-block;
+  background: var(--sd-blue-darker);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+
+.current-issue-cover {
+  width: 164px;
+  height: auto;
+  margin: 0 auto 14px;
+  border-radius: 3px;
+  box-shadow: var(--shadow-cover);
+  border: 1px solid rgba(51, 72, 27, 0.16);
+}
+
+.current-issue-vol {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.current-issue-meta {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0 0 16px 0;
+}
+
+.current-issue-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.current-issue-toc {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 2px;
+}
+
+.toc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 20px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--sd-blue-darker);
+}
+
+.toc-list {
+  padding: 4px 20px 8px;
+}
+
+.toc-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.toc-item:last-child {
+  border-bottom: none;
+}
+
+.toc-title {
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  font-weight: 600;
+  line-height: 1.38;
+  margin: 0 0 6px 0;
+}
+
+.toc-title a {
+  color: var(--text-primary);
+}
+
+.toc-title a:hover {
+  color: var(--sd-blue);
+}
+
+.toc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.toc-doi {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
    7. Articles Section (ScienceDirect Tabbed Articles Grid)
    ========================================================================== */
 .articles-tabs {
@@ -1611,6 +1737,7 @@ button {
   }
 
   .about-grid,
+  .current-issue-grid,
   .two-col-editorial {
     grid-template-columns: 1fr;
     gap: 28px;

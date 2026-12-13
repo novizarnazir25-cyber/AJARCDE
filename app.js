@@ -7,6 +7,50 @@
 const ARTICLES_DATA = {
   latest: [
     {
+      id: "v10i3-1308",
+      type: "Research article",
+      openAccess: true,
+      title: "Proximate Characteristics and Digestibility of Protein in Mushroom Rendang Produced by Sterilization Using a Modified Pressure-Cooking Method",
+      authors: "Rendri Yaswan, Novizar Nazir, Daimon Syukri",
+      issue: "Volume 10, Issue 3, 2026",
+      doi: "10.29165/ajarcde.v10i3.1308",
+      url: "https://doi.org/10.29165/ajarcde.v10i3.1308",
+      abstract: "Evaluates the proximate composition and protein digestibility of plant-based mushroom rendang processed via modified pressure-cooking sterilization to extend shelf life while preserving traditional culinary and nutritional quality for local food SMEs."
+    },
+    {
+      id: "v10i3-1264",
+      type: "Research article",
+      openAccess: true,
+      title: "Digital Readiness and Extension Support in Chili Farmers' Plantix Adoption for Pest Control in Indonesia",
+      authors: "Putri Aulia Wardani, Gunawan Gunawan, Arum Pratiwi",
+      issue: "Volume 10, Issue 3, 2026",
+      doi: "10.29165/ajarcde.v10i3.1264",
+      url: "https://doi.org/10.29165/ajarcde.v10i3.1264",
+      abstract: "Investigates smallholder chili farmers' digital readiness and agricultural extension support mechanisms driving adoption of the Plantix diagnostic application for integrated pest management and yield protection."
+    },
+    {
+      id: "v10i3-1318",
+      type: "Research article",
+      openAccess: true,
+      title: "Community Partnership Program (PM-UPUD): Sanitation Management and Eco-Enzyme Production for Bali Cattle Fattening at Balangan, Kuwum Village, Mengwi, Badung",
+      authors: "Ni Made Ayu Gemuh Rasa Astiti, Putu Diah Asrida, Ida Ayu Surasmi, Yesaya Wadu, I Putu Wisnu Wibawa Putra",
+      issue: "Volume 10, Issue 3, 2026",
+      doi: "10.29165/ajarcde.v10i3.1318",
+      url: "https://doi.org/10.29165/ajarcde.v10i3.1318",
+      abstract: "Demonstrates participatory livestock sanitation improvements and eco-enzyme production implemented with Bali cattle farmers to cut odor emissions, improve animal health, and strengthen circular rural economies."
+    },
+    {
+      id: "v10i3-1111",
+      type: "Research article",
+      openAccess: true,
+      title: "Synthesis of Calcium Carbonate from Carbide Lime Waste (Ca(OH)2) Using a Bubble Column Reactor with the Carbonation Method",
+      authors: "Imanda Rahmawaty, Rafi Rajendra, Ketut Sumada, Ni Ketut Sari, Nurul Widji Triana",
+      issue: "Volume 10, Issue 3, 2026",
+      doi: "10.29165/ajarcde.v10i3.1111",
+      url: "https://doi.org/10.29165/ajarcde.v10i3.1111",
+      abstract: "Presents a carbonation-based valorization route converting industrial carbide lime waste into precipitated calcium carbonate inside a bubble column reactor, contributing to industrial symbiosis and CO2 utilization."
+    },
+    {
       id: "v10i1-874",
       type: "Research article",
       openAccess: true,
@@ -27,96 +71,52 @@ const ARTICLES_DATA = {
       doi: "10.29165/ajarcde.v10i1.857",
       url: "https://doi.org/10.29165/ajarcde.v10i1.857",
       abstract: "Accurate quantification of bioactive anthocyanins is essential for developing functional local food products. This paper optimizes an LC-MS/MS analytical protocol to deliver faster turnaround, higher sensitivity, and validated reproducibility for academic and community agro-industry testing services."
-    },
-    {
-      id: "v10i1-871",
-      type: "Research article",
-      openAccess: true,
-      title: "Web-Based Hospital Human Resource Management and Activity Information System (SIM-KARS): A Case Study at RSKM Regina Eye Center",
-      authors: "Arsyad Hamidi, Ilham Tri Maulana, Nency Extise Putri, Yessy Prima Putri",
-      issue: "Volume 10, Issue 1, 2026",
-      doi: "10.29165/ajarcde.v10i1.871",
-      url: "https://doi.org/10.29165/ajarcde.v10i1.871",
-      abstract: "Digital transformation in regional healthcare institutions enhances service responsiveness and human resource accountability. This study designs and evaluates SIM-KARS, a web-based human resource and clinical activity information platform tailored to community eye-care operations."
-    },
-    {
-      id: "v9i1-577",
-      type: "Research article",
-      openAccess: true,
-      title: "Optimization of Cassava Flour Cookies Characteristics Using Response Surface Methodology",
-      authors: "Patricia Febriani Rompis, Ulya Sarofa, Hadi Munarko",
-      issue: "Volume 9, Issue 1, 2025",
-      doi: "10.29165/ajarcde.v9i1.577",
-      url: "https://doi.org/10.29165/ajarcde.v9i1.577",
-      abstract: "Substituting imported wheat flour with locally sourced modified cassava flour strengthens regional food sovereignty. Using Response Surface Methodology (RSM), this study identifies optimal formulation parameters that maximize crispness, sensory acceptance, and nutritional profile for SME bakery producers."
-    },
-    {
-      id: "v9i1-563",
-      type: "Research article",
-      openAccess: true,
-      title: "Utilization of Wastewater from Air Conditioner Circulation Systems for Clean Water Energy Efficiency and Industrial Equipment Maintenance",
-      authors: "Subandi, Ailsa Azalia, Mutia Rizkia Shaffira, Nurma Pratiwi",
-      issue: "Volume 9, Issue 1, 2025",
-      doi: "10.29165/ajarcde.v9i1.563",
-      url: "https://doi.org/10.29165/ajarcde.v9i1.563",
-      abstract: "Condensate recovery from air-conditioning systems offers an overlooked, low-mineral water source in humid tropical regions. This applied engineering study evaluates condensate quality, harvesting capacity, and cost savings when repurposed for clean water efficiency and cooling equipment maintenance."
-    },
-    {
-      id: "v9i1-524",
-      type: "Research article",
-      openAccess: true,
-      title: "Performance of Balinese Pigs Fed with Banana Stem and Lamtoro (Leucaena leucocephala) Leaf-Based Diets Fermented for Different Durations in the Sukanadi Women Farmer Group",
-      authors: "Yon Tonga, I Gede Sutapa, Ni Made Yudiastari, Desandro T. Ama, Ignasius Ghari Jati",
-      issue: "Volume 9, Issue 1, 2025",
-      doi: "10.29165/ajarcde.v9i1.524",
-      url: "https://doi.org/10.29165/ajarcde.v9i1.524",
-      abstract: "Participatory livestock nutrition trials with the Sukanadi Women Farmer Group demonstrate how fermented banana stem and Leucaena leucocephala leaf silage reduces feed costs while sustaining growth performance in smallholder Balinese pig farming systems."
     }
   ],
   inpress: [
     {
-      id: "v11i1-aip1",
-      type: "Research article • Advance online",
+      id: "v11i1-1427",
+      type: "Research article • Vol. 11 (2027)",
       openAccess: true,
-      title: "Circular Bioeconomy Pathways for Tropical Agro-Industrial Biomass: Integrating Life Cycle Assessment and Community Value Chains",
-      authors: "Editorial Showcase — Volume 11 (2027) Advance Track",
-      issue: "Volume 11, Issue 1, April 2027 (In Press)",
-      doi: "10.29165/ajarcde.v11i1 (Forthcoming)",
-      url: "https://ajarcde-safe-network.org/index.php/ajarcde/issue/current",
-      abstract: "Accepted manuscript template showcasing AJARCDE's 2027 thematic emphasis on life cycle sustainability assessment (LCSA), bio-based industrial symbiosis, and equitable income generation across Asia-Pacific rural agro-clusters."
+      title: "Utilization of Mature Coconut Water and Tempeh Flour as Raw Materials for Sweet Soy Sauce: Physicochemical and Sensory Characteristics",
+      authors: "Eka Nurriza Khairunnisa, Hilwatullisan, Desti Lidya, Dara Tria, Zahra Zahra",
+      issue: "Volume 11, Issue 1, 2027",
+      doi: "10.29165/ajarcde.v11i1.1427",
+      url: "https://doi.org/10.29165/ajarcde.v11i1.1427",
+      abstract: "Investigates the valorization of mature coconut water combined with tempeh flour to formulate sweet soy sauce, evaluating viscosity, total soluble solids, protein content, and consumer sensory acceptance for community food enterprises."
     },
     {
-      id: "v11i1-aip2",
-      type: "Review article • Advance online",
+      id: "v11i1-1342",
+      type: "Research article • Vol. 11 (2027)",
       openAccess: true,
-      title: "Functional Indigenous Food Ingredients in Southeast Asia: Extraction Technologies, Bioactivity, and Micro-Enterprise Scaling",
-      authors: "Editorial Showcase — Volume 11 (2027) Advance Track",
-      issue: "Volume 11, Issue 1, April 2027 (In Press)",
-      doi: "10.29165/ajarcde.v11i1 (Forthcoming)",
-      url: "https://ajarcde-safe-network.org/index.php/ajarcde/issue/current",
-      abstract: "A comprehensive review linking green extraction methods for tropical functional foods with community-scale processing standards, shelf-life stability, and export readiness for rural food cooperatives."
+      title: "Optimization of Ultrasonic Extraction of Kaempferia galanga L. Rhizomes Using OFAT for Antioxidant and Phenolic-Flavonoid Responses",
+      authors: "Nurjannah El Firsti, Yefrida Yefrida, Refilda Refilda",
+      issue: "Volume 11, Issue 1, 2027",
+      doi: "10.29165/ajarcde.v11i1.1342",
+      url: "https://doi.org/10.29165/ajarcde.v11i1.1342",
+      abstract: "Applies ultrasound-assisted extraction optimized via One-Factor-at-a-Time (OFAT) design to maximize antioxidant capacity, total phenolics, and flavonoid yields from Kaempferia galanga L. rhizomes for functional food and nutraceutical applications."
     },
     {
-      id: "v11i1-aip3",
-      type: "Research article • Advance online",
+      id: "v11i1-1353",
+      type: "Research article • Vol. 11 (2027)",
       openAccess: true,
-      title: "Digital Agritech Adoption and Climate-Smart Advisory Platforms for Smallholder Horticulture Resilience",
-      authors: "Editorial Showcase — Volume 11 (2027) Advance Track",
-      issue: "Volume 11, Issue 1, April 2027 (In Press)",
-      doi: "10.29165/ajarcde.v11i1 (Forthcoming)",
-      url: "https://ajarcde-safe-network.org/index.php/ajarcde/issue/current",
-      abstract: "Evaluates mobile diagnostic tools and participatory extension models in reducing crop loss, optimizing agro-input efficiency, and closing the digital divide among tropical smallholder farmers."
+      title: "Potential of Halotolerant Bacillus spp and Red Spinach for Soil Salinity Bioremediation in Lapindo Mud, Sidoarjo",
+      authors: "Nasywa Merry Teja Kamini, Endang Triwahyu Prasetyawati, Arika Purnawati",
+      issue: "Volume 11, Issue 1, 2027",
+      doi: "10.29165/ajarcde.v11i1.1353",
+      url: "https://doi.org/10.29165/ajarcde.v11i1.1353",
+      abstract: "Evaluates a phytoremediation-microbial consortium pairing halotolerant Bacillus spp. with red spinach to mitigate salinity stress and restore soil productivity in Lapindo mud-affected agro-ecosystems."
     },
     {
-      id: "v11i1-aip4",
-      type: "Case study • Advance online",
+      id: "v11i1-1405",
+      type: "Research article • Vol. 11 (2027)",
       openAccess: true,
-      title: "Decentralized Solar-Biomass Hybrid Drying Systems for High-Value Spices in Cooperative Agro-Processing Hubs",
-      authors: "Editorial Showcase — Volume 11 (2027) Advance Track",
-      issue: "Volume 11, Issue 1, April 2027 (In Press)",
-      doi: "10.29165/ajarcde.v11i1 (Forthcoming)",
-      url: "https://ajarcde-safe-network.org/index.php/ajarcde/issue/current",
-      abstract: "Field performance evaluation of modular renewable drying infrastructure operated by village-owned enterprises, measuring thermal efficiency, essential oil retention, and greenhouse gas reductions."
+      title: "Geragogy-Based Life Skills Education for Empowering Older Adults: An Applied Community Action Research Approach",
+      authors: "Shobri Firman Susanto, I Ketut Atmaja Johny Artha, Wiwin Yulianingsih, Rofik Jalal Rosyanafi, M. Fahmi Zakariyah",
+      issue: "Volume 11, Issue 1, 2027",
+      doi: "10.29165/ajarcde.v11i1.1405",
+      url: "https://doi.org/10.29165/ajarcde.v11i1.1405",
+      abstract: "Implements a participatory geragogy-based life skills program demonstrating measurable gains in autonomy, social participation, and active aging empowerment among older community members."
     }
   ],
   downloaded: [
