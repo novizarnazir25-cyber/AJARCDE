@@ -699,6 +699,71 @@ button {
   border-radius: 2px;
 }
 
+/* Commitment to Sustainable Development Goals (SDGs) Box */
+.sdg-commitment-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--sd-blue);
+  padding: 18px 20px;
+  margin: 20px 0 20px;
+  border-radius: 2px;
+}
+
+.sdg-commitment-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+}
+
+.sdg-globe-icon {
+  width: 19px;
+  height: 19px;
+  color: var(--sd-blue);
+  flex-shrink: 0;
+}
+
+.sdg-commitment-title {
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--sd-blue-darker);
+  margin: 0;
+}
+
+.sdg-commitment-text {
+  font-size: 0.89rem !important;
+  color: var(--text-secondary) !important;
+  line-height: 1.58 !important;
+  margin: 0 0 14px 0 !important;
+}
+
+.sdg-badges-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.sdg-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--sdg-color, var(--sd-blue));
+  padding: 4px 9px;
+  font-size: 0.78rem;
+  color: var(--text-primary);
+  border-radius: 2px;
+  line-height: 1.25;
+}
+
+.sdg-chip strong {
+  color: var(--sdg-color, var(--sd-blue-darker));
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
 .about-links-row {
   display: flex;
   flex-wrap: wrap;
