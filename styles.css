@@ -1481,18 +1481,12 @@ button {
   margin-bottom: 4px;
 }
 
-.ici-logo-lockup {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  margin-bottom: 2px;
-}
-
-.ici-logo-mark {
-  width: 30px;
-  height: 30px;
-  flex-shrink: 0;
+.index-ici-logo {
+  max-width: 136px;
+  height: auto;
+  max-height: 36px;
+  object-fit: contain;
+  margin-bottom: 6px;
 }
 
 .index-badge:hover {
