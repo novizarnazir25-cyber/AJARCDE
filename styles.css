@@ -1376,6 +1376,24 @@ button {
   gap: 14px;
 }
 
+.announcement-card.announcement-featured {
+  grid-column: 1 / -1;
+  background: var(--bg-surface);
+  border-top: 4px solid var(--sd-orange);
+  padding: 24px 28px;
+}
+
+.announcement-card.announcement-featured .item-heading {
+  font-size: 1.22rem;
+  margin-bottom: 10px;
+}
+
+.announcement-card.announcement-featured .item-summary {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+
 .cfp-item,
 .news-item {
   padding: 16px 0;
