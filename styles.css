@@ -964,6 +964,101 @@ button {
   gap: 8px;
 }
 
+/* Official OJS Scopus Citation Growth Analysis Card */
+.scopus-analysis-card {
+  margin-top: 26px;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--sd-blue);
+  padding: 26px 28px;
+  border-radius: 2px;
+}
+
+.scopus-analysis-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 410px) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.scopus-chart-figure {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  padding: 12px;
+  border-radius: 2px;
+}
+
+.scopus-chart-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.scopus-chart-caption {
+  margin-top: 8px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.scopus-analysis-title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 12px 0;
+  line-height: 1.28;
+}
+
+.scopus-analysis-body p {
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+  line-height: 1.62;
+  margin: 0 0 11px 0;
+}
+
+.scopus-year-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.scopus-pill {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.scopus-pill strong {
+  color: var(--text-primary);
+}
+
+.scopus-pill.highlight {
+  background: rgba(224, 116, 22, 0.1);
+  border-color: rgba(224, 116, 22, 0.35);
+  color: var(--sd-orange-hover);
+}
+
+.scopus-pill.highlight strong {
+  color: var(--sd-orange-hover);
+}
+
+.scopus-pill.total {
+  background: var(--sd-blue-darker);
+  border-color: var(--sd-blue-darker);
+  color: #ffffff;
+}
+
+.scopus-pill.total strong {
+  color: #ffffff;
+}
+
 /* ==========================================================================
    6B. Current Issue Showcase (Vol. 11, No. 1 — 2027)
    ========================================================================== */
@@ -1811,6 +1906,7 @@ button {
 
   .about-grid,
   .current-issue-grid,
+  .scopus-analysis-grid,
   .two-col-editorial {
     grid-template-columns: 1fr;
     gap: 28px;
