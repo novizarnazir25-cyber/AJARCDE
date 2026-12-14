@@ -422,6 +422,18 @@ button {
   border-right: none;
 }
 
+.hero-metric-link {
+  display: block;
+  text-decoration: none !important;
+  color: inherit;
+  transition: opacity var(--transition), transform var(--transition);
+}
+
+.hero-metric-link:hover .hero-metric-value,
+.hero-metric-link:hover .hero-metric-label {
+  color: var(--sd-blue);
+}
+
 .hero-metric-value {
   font-family: var(--font-sans);
   font-size: 1.85rem;
@@ -1471,6 +1483,15 @@ button {
 
 .index-badge:hover {
   border-color: var(--sd-blue);
+}
+
+.index-badge-link {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.index-badge-link:hover .index-badge-name {
+  color: var(--sd-blue);
 }
 
 .index-badge-name {
