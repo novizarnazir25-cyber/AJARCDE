@@ -1502,7 +1502,8 @@ button {
   margin-bottom: 6px;
 }
 
-.index-sinta-logo {
+.index-sinta-logo,
+.index-brand-logo {
   max-width: 132px;
   height: auto;
   max-height: 36px;
