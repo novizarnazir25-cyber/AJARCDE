@@ -434,6 +434,19 @@ button {
   color: var(--sd-blue);
 }
 
+.hero-metric-logo-wrap {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 32px;
+}
+
+.hero-sinta-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+}
+
 .hero-metric-value {
   font-family: var(--font-sans);
   font-size: 1.85rem;
@@ -1489,6 +1502,14 @@ button {
   margin-bottom: 6px;
 }
 
+.index-sinta-logo {
+  max-width: 132px;
+  height: auto;
+  max-height: 36px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
 .index-badge:hover {
   border-color: var(--sd-blue);
 }
@@ -1754,6 +1775,10 @@ button {
   }
 
   .hero-metric-label {
+    justify-content: flex-start;
+  }
+
+  .hero-metric-logo-wrap {
     justify-content: flex-start;
   }
 
