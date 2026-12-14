@@ -272,7 +272,7 @@ function renderArticles() {
       <div style="grid-column: 1 / -1; padding: 32px; background: #fafafa; border: 1px solid #e0e0e0; text-align: center;">
         <p style="margin: 0 0 8px; font-weight: 600; color: #1f1f1f;">No matching articles found in this preview set.</p>
         <p style="margin: 0 0 14px; font-size: 0.88rem; color: #6e6e6e;">Try searching the complete AJARCDE OJS archive for all volumes (Vol. 1–11).</p>
-        <a class="btn-secondary" href="https://ajarcde-safe-network.org/index.php/ajarcde/search" target="_blank" rel="noopener">Search full OJS Archive ↗</a>
+        <a class="btn-secondary" href="https://ajarcde-safe-network.org/index.php/index.php/ajarcde/search" target="_blank" rel="noopener">Search full OJS Archive ↗</a>
       </div>
     `;
     return;
