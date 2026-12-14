@@ -966,41 +966,54 @@ button {
 
 /* Official OJS Scopus Citation Growth Analysis Card */
 .scopus-analysis-card {
-  margin-top: 26px;
+  margin-top: 24px;
   background: #ffffff;
   border: 1px solid var(--border-light);
   border-top: 3px solid var(--sd-blue);
-  padding: 26px 28px;
+  padding: 22px 24px;
   border-radius: 2px;
 }
 
 .scopus-analysis-grid {
   display: grid;
-  grid-template-columns: minmax(280px, 410px) minmax(0, 1fr);
-  gap: 30px;
-  align-items: center;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
 }
 
 .scopus-chart-figure {
-  margin: 0;
-  background: #ffffff;
+  margin: 4px 0 0 0;
+  max-width: 220px;
+  background: var(--bg-surface);
   border: 1px solid var(--border-light);
-  padding: 12px;
+  padding: 8px;
   border-radius: 2px;
+}
+
+.scopus-chart-link {
+  display: block;
 }
 
 .scopus-chart-img {
   width: 100%;
   height: auto;
   display: block;
+  filter: saturate(0.72) contrast(0.97);
+  opacity: 0.93;
+  transition: filter var(--transition), opacity var(--transition);
+}
+
+.scopus-chart-figure:hover .scopus-chart-img {
+  filter: saturate(1) contrast(1);
+  opacity: 1;
 }
 
 .scopus-chart-caption {
-  margin-top: 8px;
-  font-size: 0.76rem;
+  margin-top: 6px;
+  font-size: 0.71rem;
   color: var(--text-muted);
   text-align: center;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 .scopus-analysis-title {
@@ -1906,10 +1919,14 @@ button {
 
   .about-grid,
   .current-issue-grid,
-  .scopus-analysis-grid,
   .two-col-editorial {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .scopus-analysis-grid {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 20px;
   }
 
   .collections-grid,
@@ -2003,6 +2020,7 @@ button {
   .announcements-grid,
   .publish-grid,
   .insights-grid,
+  .scopus-analysis-grid,
   .footer-grid {
     grid-template-columns: 1fr;
   }
